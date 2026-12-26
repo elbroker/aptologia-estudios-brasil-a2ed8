@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (1650 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (1651 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/
 
@@ -743,6 +743,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Gravataí (Brasil) vs Guadalajara (México): Guadalajara (México) es 3,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-gravatai-br-vs-guadalajara-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-guadalajara-mx> |
 | [Venta en Gravataí (Brasil) vs Guarulhos (Brasil): Guarulhos (Brasil) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-gravatai-vs-guarulhos.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-vs-guarulhos> |
 | [Venta en Gravataí (Brasil) vs José C. Paz (Argentina): José C. Paz (Argentina) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-gravatai-br-vs-jose-c-paz-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-jose-c-paz-ar> |
+| [Venta en Gravataí (Brasil) vs La Matanza (Argentina): La Matanza (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-gravatai-br-vs-la-matanza-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-la-matanza-ar> |
 | [Venta en Gravataí (Brasil) vs La Plata (Argentina): La Plata (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-gravatai-br-vs-la-plata-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-la-plata-ar> |
 | [Venta en Gravataí (Brasil) vs La Rochelle (Francia): La Rochelle (Francia) es 5,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-gravatai-br-vs-la-rochelle-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-la-rochelle-fr> |
 | [Venta en Gravataí (Brasil) vs Lagoa (Algarve) (Portugal): Lagoa (Algarve) (Portugal) es 9,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-gravatai-br-vs-lagoa-algarve-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-lagoa-algarve-pt> |
