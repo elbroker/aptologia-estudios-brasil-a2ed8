@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (1653 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (1654 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/
 
@@ -838,6 +838,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Guará (Brasil) vs Odivelas (Portugal): Odivelas (Portugal) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-guara-br-vs-odivelas-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-guara-br-vs-odivelas-pt> |
 | [Venta en Guará (Brasil) vs Pergamino (Argentina): Guará (Brasil) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-guara-br-vs-pergamino-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-guara-br-vs-pergamino-ar> |
 | [Venta en Guará (Brasil) vs Petrópolis (Brasil): Guará (Brasil) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-guara-vs-petropolis.html) | <https://www.aptologia.com/estudios/comparar-venta-guara-vs-petropolis> |
+| [Venta en Guará (Brasil) vs Porto Alegre (Brasil): Guará (Brasil) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-guara-vs-porto-alegre.html) | <https://www.aptologia.com/estudios/comparar-venta-guara-vs-porto-alegre> |
 | [Venta en Guará (Brasil) vs Puchuncaví (Chile): Puchuncaví (Chile) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-guara-br-vs-puchuncavi-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-guara-br-vs-puchuncavi-cl> |
 | [Venta en Guará (Brasil) vs Pucón (Chile): Pucón (Chile) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-guara-br-vs-pucon-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-guara-br-vs-pucon-cl> |
 | [Venta en Guará (Brasil) vs Rennes (Francia): Rennes (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-guara-br-vs-rennes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-guara-br-vs-rennes-fr> |
