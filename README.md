@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (1975 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (1976 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/
 
@@ -1350,6 +1350,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en João Monlevade (Brasil) vs Yerba Buena (Argentina): Yerba Buena (Argentina) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-joao-monlevade-br-vs-yerba-buena-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-joao-monlevade-br-vs-yerba-buena-ar> |
 | [Venta en Lagoa Santa (Brasil) vs Las Heras (Argentina): Lagoa Santa (Brasil) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-lagoa-santa-br-vs-las-heras-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-lagoa-santa-br-vs-las-heras-ar> |
 | [Venta en Lagoa Santa (Brasil) vs Les Sables-d'Olonne (Francia): Les Sables-d'Olonne (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-lagoa-santa-br-vs-les-sables-d-olonne-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-lagoa-santa-br-vs-les-sables-d-olonne-fr> |
+| [Venta en Lagoa Santa (Brasil) vs Luján de Cuyo (Argentina): Luján de Cuyo (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-lagoa-santa-br-vs-lujan-de-cuyo-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-lagoa-santa-br-vs-lujan-de-cuyo-ar> |
 | [Venta en Lagoa Santa (Brasil) vs Lyon (Francia): Lyon (Francia) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-lagoa-santa-br-vs-lyon-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-lagoa-santa-br-vs-lyon-fr> |
 | [Venta en Lagoa Santa (Brasil) vs Mafra (Portugal): Mafra (Portugal) es 4,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-lagoa-santa-br-vs-mafra-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-lagoa-santa-br-vs-mafra-pt> |
 | [Venta en Lagoa Santa (Brasil) vs Mar del Tuyú (Argentina): Lagoa Santa (Brasil) es 4,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-a2ed8/comparar-venta-lagoa-santa-br-vs-mar-del-tuyu-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-lagoa-santa-br-vs-mar-del-tuyu-ar> |
